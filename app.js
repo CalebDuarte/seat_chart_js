@@ -28,7 +28,7 @@ function drawChart() {
         className += " selected";
       }
 
-      // td using template literal like you asked
+
       html += `<td id="${i}-${j}" class="${className}" onclick="cellClicked(this, ${i}, ${j})">${text}</td>`;
     }
 
@@ -123,4 +123,5 @@ function updateStats() {
 }
 
 // start onload
+
 assignMode();
