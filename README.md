@@ -1,0 +1,1 @@
+# seat_chart_js
